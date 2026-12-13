@@ -102,23 +102,18 @@
   ## 📊 &nbsp;Activities
 
 <!--START_SECTION:waka-->
-📊 **This Week I Spent My Time On** 
 
-```text
-🕑︎ Time Zone: America/Sao_Paulo
+```ruby
+From: 12 November 2026 - To: 12 December 2026
 
-💬 Programming Languages: 
-No Activity Tracked This Week
+Total Time: 1 hr 31 mins
 
-🔥 Editors: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
+TOML                              ████████▒░░░░░░░░░░░░░░░░   33.48 %
+Bash                              ████████▒░░░░░░░░░░░░░░░░   32.75 %
+Markdown                          ████████░░░░░░░░░░░░░░░░░   32.50 %
+directory                         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.27 %
 ```
 
-
- Last Updated on 12/12/2026 13:39:28 UTC
 <!--END_SECTION:waka-->
   
 </div>
