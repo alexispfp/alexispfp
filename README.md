@@ -102,23 +102,15 @@
   ## 📊 &nbsp;Activities
 
 <!--START_SECTION:waka-->
-📊 **This Week I Spent My Time On** 
 
-```text
-🕑︎ Time Zone: America/Sao_Paulo
+```ruby
+From: 20 November 2026 - To: 20 December 2026
 
-💬 Programming Languages: 
-No Activity Tracked This Week
+Total Time: 0 secs
 
-🔥 Editors: 
-No Activity Tracked This Week
-
-💻 Operating System: 
-No Activity Tracked This Week
+No activity tracked
 ```
 
-
- Last Updated on 20/12/2026 03:38:41 UTC
 <!--END_SECTION:waka-->
   
 </div>
